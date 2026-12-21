@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATO Exam Preparation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #f3f6fb;
+    --grid: #dbe4f2;
+    --ink: #14213d;
+    --muted: #54627f;
+    --card: #ffffff;
+    --line: #14213d;
+    --mark: #ffd84d;
+    --tile: #e3ecff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #0f1626;
+      --grid: #1a2440;
+      --ink: #eef2fb;
+      --muted: #9aa8c7;
+      --card: #172037;
+      --line: #eef2fb;
+      --mark: #ffd84d;
+      --tile: #24315a;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: var(--ink);
+    background-color: var(--paper);
+    background-image:
+      linear-gradient(var(--grid) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: 28px 28px;
+    line-height: 1.5;
+  }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 48px 20px 72px; }
+
+  header { margin-bottom: 44px; }
+  h1 {
+    font-family: "Bricolage Grotesque", system-ui, sans-serif;
+    font-weight: 800;
+    font-size: clamp(2.2rem, 6vw, 3.8rem);
+    line-height: 1.05;
+    margin: 0 0 14px;
+    letter-spacing: -0.02em;
+  }
+  h1 span {
+    background: linear-gradient(transparent 58%, var(--mark) 58%, var(--mark) 92%, transparent 92%);
+    padding: 0 4px;
+  }
+  header p { margin: 0; max-width: 52ch; color: var(--muted); font-size: 1.05rem; }
+
+  section { margin-bottom: 52px; }
+  .sec-head {
+    display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px;
+    border-bottom: 3px solid var(--line);
+    padding-bottom: 10px; margin-bottom: 20px;
+  }
+  h2 {
+    font-family: "Bricolage Grotesque", system-ui, sans-serif;
+    font-size: clamp(1.35rem, 3.4vw, 1.9rem);
+    margin: 0; font-weight: 700;
+  }
+  .marks {
+    font-weight: 600; font-size: .95rem;
+    background: var(--mark); color: #14213d;
+    padding: 2px 10px; border-radius: 4px;
+  }
+
+  ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(2, 1fr); }
+  @media (max-width: 680px) { ul { grid-template-columns: 1fr; } }
+
+  a.subject {
+    display: flex; align-items: center; gap: 16px;
+    padding: 14px 16px;
+    background: var(--card);
+    border: 2px solid var(--line);
+    border-radius: 10px;
+    color: var(--ink);
+    text-decoration: none;
+    box-shadow: 4px 4px 0 var(--line);
+    transition: transform .12s ease, box-shadow .12s ease;
+    height: 100%;
+  }
+  a.subject:hover, a.subject:focus-visible {
+    transform: translate(3px, 3px);
+    box-shadow: 1px 1px 0 var(--line);
+  }
+  a.subject:focus-visible { outline: 3px solid var(--mark); outline-offset: 3px; }
+  .icon {
+    flex: 0 0 52px; height: 52px;
+    display: grid; place-items: center;
+    font-size: 1.7rem;
+    background: var(--tile);
+    border-radius: 8px;
+  }
+  .name {
+    font-family: "Bricolage Grotesque", system-ui, sans-serif;
+    font-weight: 700; font-size: 1.12rem; line-height: 1.25;
+  }
+  a.special { background: var(--mark); color: #14213d; }
+  a.special .icon { background: #fff; }
+
+  .note { color: var(--muted); font-size: .95rem; }
+  footer { color: var(--muted); font-size: .9rem; }
+  @media (prefers-reduced-motion: reduce) { a.subject { transition: none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>ATO Exam <span>Preparation</span></h1>
+    <p>Choose a subject to open its study page.</p>
+  </header>
+
+  <main>
+    <section aria-labelledby="paper2">
+      <div class="sec-head">
+        <h2 id="paper2">Technical Paper II</h2>
+        <span class="marks">120 Marks</span>
+      </div>
+      <ul>
+        <li><a class="subject" href="https://ssuvankar675.github.io/ATO/DL.html"><span class="icon" aria-hidden="true">🔌</span><span class="name">Digital Logic</span></a></li>
+        <li><a class="subject" href="https://ssuvankar675.github.io/ATO/COA.html"><span class="icon" aria-hidden="true">🖥️</span><span class="name">Computer Organisation and Architecture</span></a></li>
+        <li><a class="subject" href="https://ssuvankar675.github.io/ATO/DS.html"><span class="icon" aria-hidden="true">🌳</span><span class="name">Data Structures</span></a></li>
+        <li><a class="subject" href="https://ssuvankar675.github.io/ATO/C.html"><span class="icon" aria-hidden="true">💻</span><span class="name">Programming in C</span></a></li>
+        <li><a class="subject" href="https://ssuvankar675.github.io/ATO/OOPS.html"><span class="icon" aria-hidden="true">☕</span><span class="name">OOPS with C++ And Java</span></a></li>
+        <li><a class="subject" href="https://ssuvankar675.github.io/ATO/ALGO.html"><span class="icon" aria-hidden="true">🧮</span><span class="name">Algorithm</span></a></li>
+        <li><a class="subject" href="https://ssuvankar675.github.io/ATO/COMP.html"><span class="icon" aria-hidden="true">⚙️</span><span class="name">Compiler Design</span></a></li>
+        <li><a class="subject" href="https://ssuvankar675.github.io/ATO/OS.html"><span class="icon" aria-hidden="true">💽</span><span class="name">Operating System</span></a></li>
+        <li><a class="subject" href="https://ssuvankar675.github.io/ATO/DBMS.html"><span class="icon" aria-hidden="true">🗄️</span><span class="name">Databases</span></a></li>
+        <li><a class="subject" href="https://ssuvankar675.github.io/ATO/SE.html"><span class="icon" aria-hidden="true">🛠️</span><span class="name">Information Systems and Software Engineering</span></a></li>
+        <li><a class="subject" href="https://ssuvankar675.github.io/ATO/CN.html"><span class="icon" aria-hidden="true">🌐</span><span class="name">Computer Networks</span></a></li>
+        <li><a class="subject" href="https://ssuvankar675.github.io/ATO/WEB.html"><span class="icon" aria-hidden="true">🕸️</span><span class="name">Web Technologies</span></a></li>
+        <li><a class="subject" href="https://ssuvankar675.github.io/ATO/CYBER.html"><span class="icon" aria-hidden="true">🔐</span><span class="name">Cyber Security And Emerging Technologies</span></a></li>
+        <li><a class="subject" href="https://ssuvankar675.github.io/ATO/CLOUD.html"><span class="icon" aria-hidden="true">☁️</span><span class="name">Cloud Technology</span></a></li>
+        <li><a class="subject" href="https://ssuvankar675.github.io/ATO/PROB.html"><span class="icon" aria-hidden="true">🎲</span><span class="name">Probability</span></a></li>
+        <li><a class="subject special" href="https://ssuvankar675.github.io/ATO/TPSC.html"><span class="icon" aria-hidden="true">📚</span><span class="name">PREVIOUS YEAR ALL TPSC TECHNICAL QUESTION</span></a></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="paper1">
+      <div class="sec-head">
+        <h2 id="paper1">General Ability Test Paper-I</h2>
+        <span class="marks">50 Marks</span>
+        <span class="note">Following are previous historic questions</span>
+      </div>
+      <ul>
+        <li><a class="subject" href="https://ssuvankar675.github.io/ATO/ENG.html"><span class="icon" aria-hidden="true">✍️</span><span class="name">English Language</span></a></li>
+        <li><a class="subject" href="https://ssuvankar675.github.io/ATO/RSN.html"><span class="icon" aria-hidden="true">🧩</span><span class="name">Reasoning</span></a></li>
+        <li><a class="subject" href="https://ssuvankar675.github.io/ATO/QNT.html"><span class="icon" aria-hidden="true">📐</span><span class="name">Quantitative Aptitude</span></a></li>
+        <li><a class="subject" href="https://ssuvankar675.github.io/ATO/NETripura.html"><span class="icon" aria-hidden="true">🗺️</span><span class="name">Tripura North East Static GK</span></a></li>
+        <li><a class="subject" href="https://ssuvankar675.github.io/ATO/INDIA.html"><span class="icon" aria-hidden="true">🏛️</span><span class="name">Elementary Indian History and Geography</span></a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>Select any subject above to open its page.</footer>
+</div>
+</body>
+</html>
